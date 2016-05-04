@@ -1,0 +1,3 @@
+To be able to complete this [project](), we must first understand the current codebase of [EscherConverter]. As we are basically doing the reverse of the conversion process which EscherConverter surrently supports, a clear understanding and mental model of how the conversion between Escher's format and SBML/SBGN takes place.
+
+For that we will be going through the whole project, visiting and focussing on the important points, pondering on why is it important, what can be improved, what features will be added, what should be removed/replaced/updated, and most importantly, how it ties up to the larger process of the conversion. Let's get started then.
