@@ -5,3 +5,6 @@
   * https://github.com/FasterXML/jackson-module-jsonSchema
 * How much of the existing codebase should we use?
 * How much time should we spend making the classes _generic_, in case we support other input or output file formats in the future?
+* Create some JUnit tests to EscherConverter
+* Do some refactoring
+* Post bug reports
