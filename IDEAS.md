@@ -4,4 +4,4 @@
   * https://github.com/fge/json-schema-validator
   * https://github.com/FasterXML/jackson-module-jsonSchema
 * How much of the existing codebase should we use?
-* How much time should we spend making the classes /generic/, in case we support other input or output file formats in the future?
+* How much time should we spend making the classes _generic_, in case we support other input or output file formats in the future?
