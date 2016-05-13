@@ -8,3 +8,4 @@
 * Create some JUnit tests to EscherConverter
 * Do some refactoring
 * Post bug reports
+* move this to Google Docs?
