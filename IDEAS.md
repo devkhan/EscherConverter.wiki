@@ -11,3 +11,5 @@
 * move this to Google Docs?
 
 * Command line arguments framework: https://github.com/cbeust/jcommander
+* Is localization code still needed?
+* Depending on SysBio
