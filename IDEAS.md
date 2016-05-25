@@ -9,3 +9,5 @@
 * Do some refactoring
 * Post bug reports
 * move this to Google Docs?
+
+* Command line arguments framework: https://github.com/cbeust/jcommander
