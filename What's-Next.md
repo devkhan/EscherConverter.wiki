@@ -30,6 +30,6 @@ The above two may change in order as they both are important and crucial to the 
 
 By this time, we should have completed all the above things, and we should start writing the client-side. This will allow the user to upload and download files. For this, I think we can also integrate this right into Escher's website. Will be decided later.
 
-NOTE: All of the above things are also tracked in this [issue](). We will discuss it there in details, so keep an eye there too.
+NOTE: All of the above things are also tracked in this [issue](https://github.com/SBRG/EscherConverter/issues/3). We will discuss it there in details, so keep an eye there too.
 
 *Namaste.*
