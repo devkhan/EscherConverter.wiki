@@ -9,7 +9,9 @@
 * Do some refactoring
 * Post bug reports
 * move this to Google Docs?
-
 * Command line arguments framework: https://github.com/cbeust/jcommander
 * Is localization code still needed?
 * Depending on SysBio
+* Do we need to also generate models files from SBML-Layout?
+  * COBRApy already does this
+  * web microservice for converting SBML models to COBRA JSON models
